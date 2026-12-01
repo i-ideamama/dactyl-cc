@@ -1,3 +1,5 @@
+# building one of these myself! (WIP)
+
 # Dactyl CC Keyboard
 
 This keyboard and associated libraries take heavy inspiration from the
